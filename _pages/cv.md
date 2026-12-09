@@ -7,6 +7,8 @@ redirect_from:
   - /resume
 ---
 
+**[Download my 1-page resume (PDF)](/files/Abhinav_Rachakonda_Resume.pdf)**
+
 **[Download my full CV (PDF)](/files/Abhinav_Rachakonda_CV.pdf)**
 
 Education
