@@ -7,7 +7,7 @@ author_profile: true
 
 Evaluating Generative AI on Fragmentary Latin Literary Criticism
 ------
-*Jan. 2025 – present · with Pramit Chaudhuri and Joseph Dexter (UT Austin) · presented at iGAIAS 2026; submitted for publication*
+*Jan. 2025 – present · with Pramit Chaudhuri and Joseph Dexter · presented at iGAIAS 2026; submitted for publication*
 
 * Benchmarked 16 LLMs from six providers (2026) against human-annotated responses from three 2024 models on graduate-seminar tasks, using a rubric of error and invention (hallucination) flags plus six-point plausibility, originality, and holistic ratings.
 * Found rapid capability gains: no 2024 model reliably attributed any of four unlabeled fragments, while 10 of 16 models in 2026 identified at least three, and a low-cost model matched the most expensive one.

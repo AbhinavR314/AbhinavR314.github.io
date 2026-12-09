@@ -13,7 +13,7 @@ My work sits where machine learning meets language, and often where it meets *an
 
 Current research
 ------
-* **Evaluating generative AI on Latin literary criticism.** With Pramit Chaudhuri and Joseph Dexter (UT Austin), I benchmarked 16 LLMs from six providers on graduate-seminar tasks over fragmentary Latin texts. Presented at iGAIAS 2026; submitted for publication.
+* **Evaluating generative AI on Latin literary criticism.** With Pramit Chaudhuri and Joseph Dexter, I benchmarked 16 LLMs from six providers on graduate-seminar tasks over fragmentary Latin texts. Presented at iGAIAS 2026; submitted for publication.
 * **Text authorship identification** (master's thesis, advised by Guido Montúfar). Stylometric and embedding-based attribution of Latin poets, now extending to human vs. AI-written text and the robustness of AI detectors to paraphrase.
 * **Bilingual wordplay in Ovid.** A Python pipeline that searches the *Metamorphoses* for Greek–Latin homophonic puns at scale. Manuscript in preparation.
 
