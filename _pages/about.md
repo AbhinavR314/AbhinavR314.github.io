@@ -9,7 +9,7 @@ redirect_from:
 
 I'm a master's student in **Applied Statistics & Data Science at UCLA** (GPA 4.00, Full-Tuition Award, expected June 2027). Before that I studied at **The University of Texas at Austin**, earning a B.S. in Mathematics and a B.A. in Classical Languages (Latin) in May 2025.
 
-My work sits where machine learning meets language, and often where it meets *old* language. I build and evaluate NLP and LLM systems, and I use Latin and Greek literature as a demanding test bed: texts that are fragmentary, densely allusive, and full of wordplay that standard tools were never designed to see.
+My work sits where machine learning meets language, and often where it meets *ancient* language. I build and evaluate NLP and LLM systems, and I use Latin and Greek literature as a demanding benchmark: texts that are fragmentary, densely allusive, and full of wordplay that standard tools were never designed to see.
 
 Current research
 ------
