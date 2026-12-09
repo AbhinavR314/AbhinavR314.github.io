@@ -23,7 +23,7 @@ repository               : "https://github.com/AbhinavR314/AbhinavR314.github.io
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "abhinav.jpg"
   name             : "Abhinav Rachakonda"
   pronouns         : # example: "she/her"  
   bio              : "M.S. student in Applied Statistics & Data Science at UCLA. LLM evaluation, NLP, and computational classics."
