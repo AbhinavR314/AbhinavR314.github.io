@@ -16,4 +16,4 @@ Talks
 
 Creative writing
 ------
-* Original Latin, Greek, and English poetry with commentary. *Hapax Legomena* (UT Austin undergraduate classics journal), Vol. 3 (2024) and Vol. 4 (2025).
+* Original Latin, Greek, and English poetry with commentary. *Hapax Legomena* (UT Austin undergraduate classics journal), Vol. 3 (2024) and Vol. 4 (2025). Read *Latine ab Balatrone Verba Dicta* (2024) and *Bella Siderea* (2025) on the [Poetry](/poetry/) page.
