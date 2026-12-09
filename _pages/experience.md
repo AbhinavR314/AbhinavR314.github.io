@@ -1,7 +1,9 @@
 ---
 layout: single
-title: "Teaching & Service"
-permalink: /teaching/
+title: "Experience"
+permalink: /experience/
+redirect_from:
+  - /teaching/
 author_profile: true
 ---
 
@@ -17,7 +19,7 @@ Quizbowl Question Writer and Editor
 ------
 *Sept. 2023 – present*
 
-Wrote and edited hundreds of questions for national tournaments and organizations (PACE, IHSA, ACF), and helped lead a 28-person writing team for a high school tournament.
+Wrote and edited hundreds of questions for national tournaments and organizations (PACE, IHSA, ACF), and helped lead a 28-person writing team for a high school tournament. See the [Quizbowl](/quizbowl/) page for the full list of sets.
 
 Certamen Coach & Area F Co-Chair
 ------

@@ -5,166 +5,14 @@ permalink: /poetry/
 author_profile: true
 ---
 
-Latine ab Balatrone Verba Dicta
-------
-*Original Latin verse. Published in* Hapax Legomena *(UT Austin undergraduate classics journal), Vol. 3 (2024), pp. 49–55.*
+<a id="contents-top"></a>
 
-[Commentary (Google Doc)](https://docs.google.com/document/d/1wsFePig_C7XY0lor5GdsM-uadkdBsSxxrlIFK8H2T8I/edit?usp=sharing) · [View as published (PDF)](/files/Rachakonda_Latine_ab_Balatrone_Verba_Dicta_Hapax2024.pdf)
+**Contents**
 
-<p style="text-align:center"><em>ad amicam Riyam: ā tē nūgīs lēctīs, tibi grātiam agō</em></p>
+1. [*Bella Siderea: Fabulae Galaxiae*](#bella-siderea) (2025)
+2. [*Latine ab Balatrone Verba Dicta*](#latine-ab-balatrone) (2024)
 
-<div class="poem" style="line-height:1.7; margin: 1.5em 0 1.5em 1em;">
-Arma virumque cano, Troiae qui primus ab oris.<br>
-Vergilio me non, haec nova mente mea.<br>
-illos et linguamque diu magnos ego amavi.<br>
-verba haec mitto quod nunc etiam memoro.<br>
-non scriptor sum sed forsan possis legere arte.<br>
-linea verborum daedala nam cupio.<br>
-difficile est nancisci cum quis hos mihi semper<br>
-esse egomet quirem, ast nactus amicitias.<br>
-primus amicus qui Felix certamine functus.<br>
-legi grammaticas, et legit historias.<br>
-quid certamen? pugna est menti grammatica atque<br>
-mytho et de scriptis historiaque sagax.<br>
-quod inter cladem tempus mihi multum erat raucam<br>
-pro certamine ego res didici creperas.<br>
-ex aliis ludis inveni me esse cum amicis;<br>
-inclusi domui scripsimus atque iterum.<br>
-qui omnia recteque et velociter acre animo alto<br>
-posset recordari magnus amicus adest.<br>
-non alio ludo sic femina, maxima corde,<br>
-scivit Latina probe plurima verba levans.<br>
-femina quae ludum mihi prodidit in spatio nunc<br>
-quo aedificavit sic omnia fortiter est.<br>
-non alio ludo introduxit amicum ea nobis<br>
-qui auctores scivit plurimaque historiae.<br>
-iucundi mihi quattor amici et sic adamentur<br>
-cum ad collegium imus, quam miserabile erat!<br>
-illis obveni Crocae et innumeris sociis quae<br>
-me fidet semper, pleraque mente sana.<br>
-scimus per nos aspera quaeque simul fore semper<br>
-nitentes comites inque vicem omnibus hic.<br>
-Saachi est una ex illis maxima amica iocosa.<br>
-semper avenae amor est; grammaticam docui.<br>
-Kushaal, qui historiae studuit, socius quoque doctus<br>
-et quoque qui sequitur sic Hieronymum amans.<br>
-quattuor amici post certamina nos operosa<br>
-conventuri omnes ut loqueremur apud.<br>
-dicam mox magis ast dicendum est laetitiam esse.<br>
-ut laetus faciunt hoc spatiumque amici.<br>
-omnes quaerunt cur operam faciam auxiliando<br>
-cum nullo pretio. quaestio legitima est.<br>
-et obiter certamine quodam plurima feci<br>
-quod finxi quia ego caesus amore vorax.<br>
-vis responsum e me? simplex. valde molito utor.<br>
-illa mea refert atque docere adamo.<br>
-facio ut haec moriens aeterne lingua supersit.<br>
-si facere possum, scilicet auxilio.<br>
-in certamine cum vicissent urbe mea sic<br>
-laetus eram saltem me auxilio esse alicui.<br>
-possum nunc operari cum sociis aliisque.<br>
-illa cui verba dedi quae legit haec studio<br>
-dixit me cur mansisset certamine functum<br>
-quod summus honor est quem tribuunt aliqui.<br>
-gratiam ago Riyae quod cum labor sit tamen ullum<br>
-tempus comparat ut me roget omnibus his<br>
-et scripsit mihi milia verba e corde benigno.<br>
-verbis dictis scis magnificam ex aliquis.<br>
-Asteria est suavissima quae mythis studuitque<br>
-subvenit et mihi sic, quae favitor mihi erat.<br>
-bruma cum iuxta me esset nam, sedimus una.<br>
-diximus amplexi. dicere pax animi.<br>
-cum cogebar ut eligerem ob quod sollicitatus<br>
-quaerens quomodo sim fecit hoc ut placidus.<br>
-est Isaac cum quo de multis colloquor amplis.<br>
-primo auctoribus et grammaticis loquimur<br>
-et nunc cum Graecam nos discimus, attoniti una.<br>
-dicere possumus et de vetulis aliquis.<br>
-Maddie est auxilio mihi pro certamine docta<br>
-multa in qua nisus languidiorque labans.<br>
-erat amica, auditque querentem me, mihi magna,<br>
-omnibus in casu, cum eriperent avide.<br>
-mente tenete illos vitam annos vel duo vel tres.<br>
-eveniunt ut nem; mens mea navigium est.<br>
-dodrans annorum nunc trivit tam celer, eheu!<br>
-sed tam demens sum quam socii hic lepidi.<br>
-hi me inspirant ut scribam, mirabile lectu!<br>
-quomodo discamus? scripsi iterumque iterum.<br>
-nec spatium nec tempus me facient ut amicos<br>
-mente amittam quod vincula sint valida.<br>
-cum ebrius essem, scriptis mens mea erat melior sed<br>
-non crebro poto, quam miserabile erat!<br>
-littera Nasonis lecta auxit cognitionem<br>
-carminis et linguae. scribere nunc facile est!<br>
-cur Graecum discam nescivit, sed mihi placet.<br>
-saepe est difficile πράγματά μοι τὰ μαθεῖν.<br>
-sed quae appellatur sic anser, amicam et amoenam<br>
-inveni discens Graeculum ea sine non.<br>
-cum imprimere anxit me, statim auxilio mihi grate.<br>
-posse scivi me credere quae mihi adest.<br>
-nescio quid scribam nunc mente propter inane.<br>
-non frustra rebor mox aliquemve aliquid.<br>
-primo scire volo num possim scribere metro.<br>
-nunc possum, scribam sic veluti Matius,<br>
-qui Iliadem convertit Latine: forsitan esset<br>
-vertere quam melius scribere mente sua.<br>
-et parce mihi! verbis scriptis, lemmata mutem.<br>
-nam mea mens errat; vaticinatur humus.<br>
-Nasonis multae lanae sunt carmina magna<br>
-propter quod possunt et mea. sic bona sunt!<br>
-dum sedeo, est tempus mihi pensare et graviter res.<br>
-—Helvetio frangam moenia quarta volans<br>
-ad tempus dilabendum et spectacula multa<br>
-fessus spectavi de atro equite et sociis—<br>
-optime non peregrinum nunc nosco inter amicos.<br>
-est communia sic! sum optimus effigies!<br>
-cum cognovissem ingenium, semper timeo ne<br>
-et mei amici me, me miserum, teneant<br>
-mente secundum ab amantibus altis. O Venus, et cur?<br>
-flocci non facio. vivimus atque adament.<br>
-O Parcae, sit quid mihi fatum? pernicies est?<br>
-me fugiente, tamen me sequitur. fuga non.<br>
-fatum peius quit. lignum deest et mihi caedes<br>
-Troiae et cetera sed fata timens timeo.<br>
-nunc scis cur habeam non longe illos socios, qui<br>
-significant multum, quos vehementer amo<br>
-fata in fossa tam pereant velociter aegra<br>
-heros quam tactus fulmine currit rubro!<br>
-ut Flaccus dixit in scriptis, carpe diem sic!<br>
-aetatem gaude! laetitiam capio!<br>
-nuper pro certamine vectus quod fruor acre<br>
-post dixi menses omnibus omnia nam.<br>
-tandem, tres horas vectus, tempus mihi multum<br>
-et librum legi numinibus pateram.<br>
-fervor amabilis est lectu inter semideos et<br>
-paene illud me fert ad lacrimas oculis.<br>
-vae vae vae vae vae vae vae vae vae mihi vae vae:<br>
-hanc artem nactus, scribere laeva queo.<br>
-aut numeros in versus scribam, abite legentes!<br>
-nam duo quadratus quomodo quattuor est?<br>
-scribe quadratum mensuris binum pariterque<br>
-cerne superficiem. quod medio est numerus.<br>
-anello nihil est, quod mutat non elementum<br>
-addendo. monstra multiplicare nihil<br>
-esse elemento ipsum nil, quod facile est specere, ecce!<br>
-dic elementum tau. scilicet est nihil et<br>
-nil nihil. et nihil in tau est nihil et nihil in tau.<br>
-deducendo aeque, perficitur ratio.<br>
-edere dum conor, reputo hortatos studio me<br>
-ut divulgem mox, quod mihi subvenit et<br>
-multi mecum discente augent laetitiam quod<br>
-est melius semper discere cum sociis.<br>
-multos frustratus, die eodem scribere verba<br>
-finitus monstro Volvatre verba mea<br>
-scripta adamandi causa Latine, quae abdita sunt quod<br>
-est metus in mentem quod mihi amor meus est.<br>
-sed nisi sic operarer, scirem non nihil ullo.<br>
-scripsisse placet hoc, quod mihi pax animi.<br>
-acta est fabula. plauditisque flevi.<br>
-</div>
-
-
-Bella Siderea: Fabulae Galaxiae
+Bella Siderea: Fabulae Galaxiae (2025) {#bella-siderea}
 ------
 *A Star Wars epic in Latin, Ancient Greek, and English verse (314 lines). Written for* Hapax Legomena *(UT Austin undergraduate classics journal), Vol. 4 (2025).*
 
@@ -486,6 +334,168 @@ Bella Siderea: Fabulae Galaxiae
 <div class="pl">ὡς κρατερώτατος Ὀυρανόπεζος Ἀσώκᾳ ἄμειψεν.</div>
 <div class="pl">ὡς, ἱεροῦ τοῖ᾽ ἀγνυμένου περὶ, τὼ δ᾽ ἐμαχέσθην.</div>
 </div>
+
+<p style="text-align:right"><a href="#contents-top">↑ Back to contents</a></p>
+
+Latine ab Balatrone Verba Dicta (2024) {#latine-ab-balatrone}
+------
+*Original Latin verse. Published in* Hapax Legomena *(UT Austin undergraduate classics journal), Vol. 3 (2024), pp. 49–55.*
+
+[Commentary (Google Doc)](https://docs.google.com/document/d/1wsFePig_C7XY0lor5GdsM-uadkdBsSxxrlIFK8H2T8I/edit?usp=sharing) · [View as published (PDF)](/files/Rachakonda_Latine_ab_Balatrone_Verba_Dicta_Hapax2024.pdf)
+
+<p style="text-align:center"><em>ad amicam Riyam: ā tē nūgīs lēctīs, tibi grātiam agō</em></p>
+
+<div class="poem" style="line-height:1.7; margin: 1.5em 0 1.5em 1em;">
+Arma virumque cano, Troiae qui primus ab oris.<br>
+Vergilio me non, haec nova mente mea.<br>
+illos et linguamque diu magnos ego amavi.<br>
+verba haec mitto quod nunc etiam memoro.<br>
+non scriptor sum sed forsan possis legere arte.<br>
+linea verborum daedala nam cupio.<br>
+difficile est nancisci cum quis hos mihi semper<br>
+esse egomet quirem, ast nactus amicitias.<br>
+primus amicus qui Felix certamine functus.<br>
+legi grammaticas, et legit historias.<br>
+quid certamen? pugna est menti grammatica atque<br>
+mytho et de scriptis historiaque sagax.<br>
+quod inter cladem tempus mihi multum erat raucam<br>
+pro certamine ego res didici creperas.<br>
+ex aliis ludis inveni me esse cum amicis;<br>
+inclusi domui scripsimus atque iterum.<br>
+qui omnia recteque et velociter acre animo alto<br>
+posset recordari magnus amicus adest.<br>
+non alio ludo sic femina, maxima corde,<br>
+scivit Latina probe plurima verba levans.<br>
+femina quae ludum mihi prodidit in spatio nunc<br>
+quo aedificavit sic omnia fortiter est.<br>
+non alio ludo introduxit amicum ea nobis<br>
+qui auctores scivit plurimaque historiae.<br>
+iucundi mihi quattor amici et sic adamentur<br>
+cum ad collegium imus, quam miserabile erat!<br>
+illis obveni Crocae et innumeris sociis quae<br>
+me fidet semper, pleraque mente sana.<br>
+scimus per nos aspera quaeque simul fore semper<br>
+nitentes comites inque vicem omnibus hic.<br>
+Saachi est una ex illis maxima amica iocosa.<br>
+semper avenae amor est; grammaticam docui.<br>
+Kushaal, qui historiae studuit, socius quoque doctus<br>
+et quoque qui sequitur sic Hieronymum amans.<br>
+quattuor amici post certamina nos operosa<br>
+conventuri omnes ut loqueremur apud.<br>
+dicam mox magis ast dicendum est laetitiam esse.<br>
+ut laetus faciunt hoc spatiumque amici.<br>
+omnes quaerunt cur operam faciam auxiliando<br>
+cum nullo pretio. quaestio legitima est.<br>
+et obiter certamine quodam plurima feci<br>
+quod finxi quia ego caesus amore vorax.<br>
+vis responsum e me? simplex. valde molito utor.<br>
+illa mea refert atque docere adamo.<br>
+facio ut haec moriens aeterne lingua supersit.<br>
+si facere possum, scilicet auxilio.<br>
+in certamine cum vicissent urbe mea sic<br>
+laetus eram saltem me auxilio esse alicui.<br>
+possum nunc operari cum sociis aliisque.<br>
+illa cui verba dedi quae legit haec studio<br>
+dixit me cur mansisset certamine functum<br>
+quod summus honor est quem tribuunt aliqui.<br>
+gratiam ago Riyae quod cum labor sit tamen ullum<br>
+tempus comparat ut me roget omnibus his<br>
+et scripsit mihi milia verba e corde benigno.<br>
+verbis dictis scis magnificam ex aliquis.<br>
+Asteria est suavissima quae mythis studuitque<br>
+subvenit et mihi sic, quae favitor mihi erat.<br>
+bruma cum iuxta me esset nam, sedimus una.<br>
+diximus amplexi. dicere pax animi.<br>
+cum cogebar ut eligerem ob quod sollicitatus<br>
+quaerens quomodo sim fecit hoc ut placidus.<br>
+est Isaac cum quo de multis colloquor amplis.<br>
+primo auctoribus et grammaticis loquimur<br>
+et nunc cum Graecam nos discimus, attoniti una.<br>
+dicere possumus et de vetulis aliquis.<br>
+Maddie est auxilio mihi pro certamine docta<br>
+multa in qua nisus languidiorque labans.<br>
+erat amica, auditque querentem me, mihi magna,<br>
+omnibus in casu, cum eriperent avide.<br>
+mente tenete illos vitam annos vel duo vel tres.<br>
+eveniunt ut nem; mens mea navigium est.<br>
+dodrans annorum nunc trivit tam celer, eheu!<br>
+sed tam demens sum quam socii hic lepidi.<br>
+hi me inspirant ut scribam, mirabile lectu!<br>
+quomodo discamus? scripsi iterumque iterum.<br>
+nec spatium nec tempus me facient ut amicos<br>
+mente amittam quod vincula sint valida.<br>
+cum ebrius essem, scriptis mens mea erat melior sed<br>
+non crebro poto, quam miserabile erat!<br>
+littera Nasonis lecta auxit cognitionem<br>
+carminis et linguae. scribere nunc facile est!<br>
+cur Graecum discam nescivit, sed mihi placet.<br>
+saepe est difficile πράγματά μοι τὰ μαθεῖν.<br>
+sed quae appellatur sic anser, amicam et amoenam<br>
+inveni discens Graeculum ea sine non.<br>
+cum imprimere anxit me, statim auxilio mihi grate.<br>
+posse scivi me credere quae mihi adest.<br>
+nescio quid scribam nunc mente propter inane.<br>
+non frustra rebor mox aliquemve aliquid.<br>
+primo scire volo num possim scribere metro.<br>
+nunc possum, scribam sic veluti Matius,<br>
+qui Iliadem convertit Latine: forsitan esset<br>
+vertere quam melius scribere mente sua.<br>
+et parce mihi! verbis scriptis, lemmata mutem.<br>
+nam mea mens errat; vaticinatur humus.<br>
+Nasonis multae lanae sunt carmina magna<br>
+propter quod possunt et mea. sic bona sunt!<br>
+dum sedeo, est tempus mihi pensare et graviter res.<br>
+—Helvetio frangam moenia quarta volans<br>
+ad tempus dilabendum et spectacula multa<br>
+fessus spectavi de atro equite et sociis—<br>
+optime non peregrinum nunc nosco inter amicos.<br>
+est communia sic! sum optimus effigies!<br>
+cum cognovissem ingenium, semper timeo ne<br>
+et mei amici me, me miserum, teneant<br>
+mente secundum ab amantibus altis. O Venus, et cur?<br>
+flocci non facio. vivimus atque adament.<br>
+O Parcae, sit quid mihi fatum? pernicies est?<br>
+me fugiente, tamen me sequitur. fuga non.<br>
+fatum peius quit. lignum deest et mihi caedes<br>
+Troiae et cetera sed fata timens timeo.<br>
+nunc scis cur habeam non longe illos socios, qui<br>
+significant multum, quos vehementer amo<br>
+fata in fossa tam pereant velociter aegra<br>
+heros quam tactus fulmine currit rubro!<br>
+ut Flaccus dixit in scriptis, carpe diem sic!<br>
+aetatem gaude! laetitiam capio!<br>
+nuper pro certamine vectus quod fruor acre<br>
+post dixi menses omnibus omnia nam.<br>
+tandem, tres horas vectus, tempus mihi multum<br>
+et librum legi numinibus pateram.<br>
+fervor amabilis est lectu inter semideos et<br>
+paene illud me fert ad lacrimas oculis.<br>
+vae vae vae vae vae vae vae vae vae mihi vae vae:<br>
+hanc artem nactus, scribere laeva queo.<br>
+aut numeros in versus scribam, abite legentes!<br>
+nam duo quadratus quomodo quattuor est?<br>
+scribe quadratum mensuris binum pariterque<br>
+cerne superficiem. quod medio est numerus.<br>
+anello nihil est, quod mutat non elementum<br>
+addendo. monstra multiplicare nihil<br>
+esse elemento ipsum nil, quod facile est specere, ecce!<br>
+dic elementum tau. scilicet est nihil et<br>
+nil nihil. et nihil in tau est nihil et nihil in tau.<br>
+deducendo aeque, perficitur ratio.<br>
+edere dum conor, reputo hortatos studio me<br>
+ut divulgem mox, quod mihi subvenit et<br>
+multi mecum discente augent laetitiam quod<br>
+est melius semper discere cum sociis.<br>
+multos frustratus, die eodem scribere verba<br>
+finitus monstro Volvatre verba mea<br>
+scripta adamandi causa Latine, quae abdita sunt quod<br>
+est metus in mentem quod mihi amor meus est.<br>
+sed nisi sic operarer, scirem non nihil ullo.<br>
+scripsisse placet hoc, quod mihi pax animi.<br>
+acta est fabula. plauditisque flevi.<br>
+</div>
+
+<p style="text-align:right"><a href="#contents-top">↑ Back to contents</a></p>
 
 <style>
 .poem-numbered { line-height:1.7; margin:1.5em 0; max-width:40em; }

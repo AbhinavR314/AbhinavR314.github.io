@@ -1,0 +1,26 @@
+---
+layout: single
+title: "Quizbowl"
+permalink: /quizbowl/
+author_profile: true
+---
+
+I've written and edited quizbowl questions since 2023, mostly in religion, mythology, history, and the classics, for high school and college tournaments run by ACF, PACE, IHSA, and independent writing teams.
+
+Editing
+------
+* **2027 Claremont Housewrite**: Other History, Mythology
+* **2026 ACF Fall**: Other History, Religion, Pop Culture, Current Events, Other Academic ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=30232))
+* **2026 IHSA State Series**: European History, Other Academic, Other Math
+* **2026 SCYLLA** (high school novice set): Head Editor (with Rahul Jogadhenu); American History, Religion, Pop Culture ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=29230))
+* **2025 ACF Fall**: Religion, Mythology ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=29146))
+* **2025 IHSA State Series**: Algebra, Other Math
+* **2024 SITH II** (high school regular difficulty): Religion, Mythology ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=28119))
+
+Writing
+------
+* **2026 Chicago Open** ([announcement](https://hsquizbowl.org/forums/viewtopic.php?p=411241))
+* **2026 PACE NSC**
+* **2025 PACE NSC** ([credits](https://hsquizbowl.org/forums/viewtopic.php?p=407049))
+* **2025 ACF Regionals** ([credits](https://hsquizbowl.org/forums/viewtopic.php?t=28758))
+* **2024 PACE NSC** ([credits](https://hsquizbowl.org/forums/viewtopic.php?t=28076))
