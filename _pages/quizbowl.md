@@ -5,10 +5,11 @@ permalink: /quizbowl/
 author_profile: true
 ---
 
-I've written and edited quizbowl questions since 2023, mostly in religion, mythology, history, and the classics, for high school and college tournaments run by ACF, PACE, IHSA, and independent writing teams.
+I've written and edited quizbowl questions since 2023 for high school and college tournaments run by ACF, PACE, IHSA, and independent writing teams.
 
 Editing
 ------
+* **2027 ACF Regionals**: Computer Science, Math, Religion ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=30344))
 * **2027 Claremont Housewrite**: Other History, Mythology
 * **2026 ACF Fall**: Other History, Religion, Pop Culture, Current Events, Other Academic ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=30232))
 * **2026 IHSA State Series**: European History, Other Academic, Other Math
