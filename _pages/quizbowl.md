@@ -10,14 +10,14 @@ I've written and edited quizbowl questions since 2023 for high school and colleg
 Editing
 ------
 * **2027 ACF Regionals**: Computer Science, Math, Religion ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=30344))
-* **2027 VAULT III** (high school regs+ difficulty): Ancient/Other History ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=30125))
+* **2027 VAULT III**: Ancient/Other History ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=30125))
 * **2027 Claremont Housewrite**: Other History, Mythology
 * **2026 ACF Fall**: Other History, Religion, Pop Culture, Current Events, Other Academic ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=30232))
 * **2026 IHSA State Series**: European History, Other Academic, Other Math
-* **2026 SCYLLA** (high school novice set): Head Editor (with Rahul Jogadhenu); American History, Religion, Pop Culture ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=29230))
+* **2026 SCYLLA**: Head Editor (with Rahul Jogadhenu); American History, Religion, Pop Culture ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=29230))
 * **2025 ACF Fall**: Religion, Mythology ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=29146))
 * **2025 IHSA State Series**: Algebra, Other Math
-* **2024 SITH II** (high school regular difficulty): Religion, Mythology ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=28119))
+* **2024 SITH II**: Religion, Mythology ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=28119))
 
 Writing
 ------
