@@ -23,4 +23,4 @@ Beyond research
 ------
 I've written and edited quizbowl questions for national tournaments since 2023, coached high school Certamen teams, and graded upper-division math courses at UT Austin. I also write original poetry in Latin, Greek, and English.
 
-I'm looking for **full-time roles in machine learning, data science, and applied research starting July 2027**. The best way to reach me is by [email](mailto:abhinav.rachakonda@gmail.com).
+I'm looking for **full-time roles in machine learning, data science, NLP, and LLM evaluation starting July 2027**. The best way to reach me is by [email](mailto:abhinav.rachakonda@gmail.com).
