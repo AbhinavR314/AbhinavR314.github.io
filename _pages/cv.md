@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: single
 title: "CV"
 permalink: /cv/
 author_profile: true
@@ -7,58 +7,50 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+**[Download my full CV (PDF)](/files/Abhinav_Rachakonda_CV.pdf)**
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* **M.S., Applied Statistics & Data Science**, University of California, Los Angeles, expected June 2027
+  * GPA 4.00/4.00 · Full-Tuition Award
+  * Coursework: Machine Learning & AI, Large Language Models in Text Mining, Applied Regression, Modern Statistical Methods, Statistical Computing, Data Management
+  * Thesis: *Text Authorship Identification* (advisor: Guido Montúfar)
+* **B.S., Mathematics** and **B.A., Classical Languages (Latin)**, The University of Texas at Austin, May 2025
+  * GPA 3.96/4.00
 
-Work experience
+Research experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* **Researcher**, The University of Texas at Austin, Sept. 2024 – present
+  * With Pramit Chaudhuri and Joseph Dexter
+  * Evaluating generative AI on fragmentary Latin literary criticism (presented at iGAIAS 2026; submitted)
+  * Detecting bilingual homophonic wordplay in Ovid's *Metamorphoses* (manuscript in preparation)
+* **Graduate research**, UCLA, 2026 – present
+  * Master's thesis on text authorship identification (advisor: Guido Montúfar)
+  * LLM verification via weak-verifier aggregation (advisor: Xiaowu Dai)
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+See [Research](/research/) for project details.
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
+Other experience
+======
+* **Quizbowl Question Writer and Editor**, Sept. 2023 – present
+* **Grader & Course Assistant**, Department of Mathematics, UT Austin, Sept. 2022 – May 2024
+
+Publications & presentations
+======
+* Chaudhuri, P., Dexter, J., & Rachakonda, A. "Fragments and Traces: Reading Latin Literary History with AI." Presented at *iGAIAS 2026: AI Literacy for the Ancient World*, University of Reading, July 3, 2026. Submitted for publication.
+* Original Latin, Greek, and English poetry with commentary, *Hapax Legomena*, Vol. 3 (2024) and Vol. 4 (2025).
+
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* **Programming & tools:** Python, R, SQL, Java, Git, AWS, Jupyter, LaTeX
+* **ML & data science:** PyTorch, TensorFlow, scikit-learn, LightGBM, NumPy, pandas, SciPy, Matplotlib
+* **LLMs & NLP:** Hugging Face Transformers, LangChain, RAG (BM25, vector search, reranking), LLM evaluation, LLM-as-judge, prompting
+* **Statistics:** regression, causal inference, experimental design
+* **Languages:** English, Telugu, Latin, Ancient Greek
 
-Publications
+Awards & service
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+* William James Battle Undergraduate Scholarship (2023, 2025)
+* Lourania Miller Scholarship (2024)
+* Full-Tuition Award, UCLA
+* Certamen Coach & Area F Co-Chair, Armadillo Classical Society / National Senior Classical League (2021–2024)
