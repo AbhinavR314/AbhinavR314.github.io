@@ -10,6 +10,7 @@ I've written and edited quizbowl questions since 2023 for high school and colleg
 Editing
 ------
 * **2027 ACF Regionals**: Computer Science, Math, Religion ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=30344))
+* **2027 VAULT III** (high school regs+ difficulty): Ancient/Other History ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=30125))
 * **2027 Claremont Housewrite**: Other History, Mythology
 * **2026 ACF Fall**: Other History, Religion, Pop Culture, Current Events, Other Academic ([announcement](https://hsquizbowl.org/forums/viewtopic.php?t=30232))
 * **2026 IHSA State Series**: European History, Other Academic, Other Math
