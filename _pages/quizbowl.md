@@ -27,3 +27,7 @@ Writing
 * **2025 PACE NSC** ([credits](https://hsquizbowl.org/forums/viewtopic.php?p=407049))
 * **2025 ACF Regionals** ([credits](https://hsquizbowl.org/forums/viewtopic.php?t=28758))
 * **2024 PACE NSC** ([credits](https://hsquizbowl.org/forums/viewtopic.php?t=28076))
+
+Tools
+------
+* **[QBReader Backup](/qbreader-backup/)**: an unofficial, static copy of the [QBReader](https://www.qbreader.org) database search, built from QBReader's public July 2026 backup.
